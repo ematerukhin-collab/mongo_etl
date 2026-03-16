@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# logs
+Logs/
+*.log
+
+# temp
+Temp/
+
+# env
+.env
+.venv/
+
+# system
+.DS_Store
+Thumbs.db
